@@ -1,0 +1,26 @@
+# **_`` Instalación de Java en Windows.``_**
+![](https://dri1.img.digitalrivercontent.net/Storefront/Company/msintl/images/English/en-INTL-Windows-10-Pro-FQC-09131/en-INTL-L-Windows-10-Pro-FQC-09131-RM2-mnco.jpg)
+
+***
+
+## Primeramente como consejo se da, que por preferencia el Cortafuegos de la Computadora este desactivado, para que así no vaya a haber ningún inconveniente durante la descarga o instalación.
+### 1. El Archivo .exe se lo encuentra en la Pagina Oracle.com
+![](https://lh4.googleusercontent.com/-mkkx6-EDIT4/AAAAAAAAAAI/AAAAAAAAEh0/w53k1yZJmCA/photo.jpg)
+### 2. En la Siguiente dirección https://www.java.com/es/download/manual.jsp se encuentra todas las descargas de Java para cualquier Sistema Operativo en este caso seria WINDOWS.
+### 3. Descargar el Archivo correcto que correspondan a las características de mi computador
+### 4. En la Carpeta de Descargas Ubicar el Archivo con nombre `"jre-8u121-windows-i586-iftw"`
+### 5. Ejecutar el Archivo, dar los permisos de administrador en caso de necesitar.
+### 6. Se abrira una ventana pequeña donde saldra la Bienvenida de Java, solo hay que poner en Instalar
+### 7. Despues Saldra una barra de estado del proceso de instalacion, se demora alrededor de 3 minutos
+### 8. Para Terminar saldra un mensaje que dira: `"JAVA SE A INSTALADO CORRECTAMENTE"`
+
+# **_`Instalación de Java en Linux.`_**
+![](http://www2.pcmag.com/media/images/507988-linux-fedora.jpg?thumb=y)
+
+***
+### 1. En la Siguiente dirección https://www.java.com/es/download/manual.jsp se encuentra todas las descargas de Java para cualquier Sistema Operativo en ese caso seria LINUX
+### 2. Descargar el Archivo correcto que correspondan a las características de mi computador
+### 3. Comprobar que el Archivo se este descargando y que el tamaño sea el correcto.
+### 4. Descomprimir el archivo
+### 5. Buscar la Carpeta BIN ahi se encontrara el Ejecutable de Java
+![](http://pad2.whstatic.com/images/thumb/4/4e/Install-Java-on-Linux-Step-6.jpg/900px-Install-Java-on-Linux-Step-6.jpg)
