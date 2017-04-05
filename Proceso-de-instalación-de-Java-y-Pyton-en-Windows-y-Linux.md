@@ -24,3 +24,7 @@
 ### 4. Descomprimir el archivo
 ### 5. Buscar la Carpeta BIN ahi se encontrara el Ejecutable de Java
 ![](http://pad2.whstatic.com/images/thumb/4/4e/Install-Java-on-Linux-Step-6.jpg/900px-Install-Java-on-Linux-Step-6.jpg)
+
+# **_`Instalación de Pyton en Windows.`_**
+
+***
