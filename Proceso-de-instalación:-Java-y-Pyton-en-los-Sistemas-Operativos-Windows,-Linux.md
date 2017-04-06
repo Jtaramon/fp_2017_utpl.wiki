@@ -25,6 +25,17 @@
 ### 5. Buscar la Carpeta BIN ahi se encontrara el Ejecutable de Java
 ![](http://pad2.whstatic.com/images/thumb/4/4e/Install-Java-on-Linux-Step-6.jpg/900px-Install-Java-on-Linux-Step-6.jpg)
 
-# **_`Instalación de Pyton en Windows.`_**
+# **_`Instalación de Pyton en Windows.`_** 
 
+***
+### 1. Primeramente seria el entrar a la pagina Oficial de Pyton y dirigirnos a las descargas https://www.python.org/downloads/
+### 2. La Pagina de Pyton te muestra claramente 2 Botones grandes amarillos los cuales puedes descargar dependiendo de la version que descargues
+### 3. En la Pestaña de descargar buscar el archivo Pyton-2.7.13.msi en mi caso es ese porque yo descargue esa versión
+### 4. Abrir el Ejecutador con extencion "msi" 
+### 5. Se abrira una ventana en donde tendras que dar siguiente para que comience la instalación.
+![](https://tutorial.djangogirls.org/es/python_installation/images/add_python_to_windows_path.png)
+### 6. Es muy importante recordar la direccion de donde ira ubicado Pyton.
+### 7. Por ultimo dar clic en Finalizar y ya estará instalado Pyton. 
+
+# **_`Instalación de Pyton en Linux`_**
 ***
