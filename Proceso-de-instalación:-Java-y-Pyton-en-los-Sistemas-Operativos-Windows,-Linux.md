@@ -39,3 +39,11 @@
 
 # **_`Instalación de Pyton en Linux`_**
 ***
+![](http://pad2.whstatic.com/images/thumb/6/66/Install-Python-Step-19.jpg/900px-Install-Python-Step-19.jpg)
+### 1. Primereramente hay que revisar que version de Pyton esta intalada en tu ordenador, porque toda version de Linux viene instalada con Pyton.
+### 2. Instala la nueva versión en Ubuntu. Abre la terminal de Linux y escribe “sudoapt-get install Python”
+### 3. instala la nueva versión en Red-hat y Fedora. Abre la terminal y escribe “sudo yum install Python”
+![](http://pad3.whstatic.com/images/thumb/4/43/Install-Python-Step-21.jpg/900px-Install-Python-Step-21.jpg)
+### 4. Instala la nueva versión en Arch Linux. Ingresa como usuario root. Escribe “pacman – S python”.
+### 5. Descarga el entorno de desarrollo IDLE. Si deseas utilizar el entorno de desarrollo, lo puedes conseguir mediante el uso de tu gestor de software de distribución. Busca “Python IDLE" para encontrar e instalar el paquete.
+![](http://pad3.whstatic.com/images/thumb/5/57/Install-Python-Step-23.jpg/900px-Install-Python-Step-23.jpg)
