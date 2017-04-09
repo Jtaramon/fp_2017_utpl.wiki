@@ -29,19 +29,19 @@
 
 ***
 ![](http://1.bp.blogspot.com/-LXxmSUJ7-0Y/UHH3rYIAT_I/AAAAAAAAAgg/vkWAPacYALY/s1600/python-logo.png)
-### 1. Primeramente seria el entrar a la pagina Oficial de Pyton y dirigirnos a las descargas https://www.python.org/downloads/
-### 2. La Pagina de Pyton te muestra claramente 2 Botones grandes amarillos los cuales puedes descargar dependiendo de la version que descargues
-### 3. En la Pestaña de descargar buscar el archivo Pyton-2.7.13.msi en mi caso es ese porque yo descargue esa versión
+### 1. Primeramente seria el entrar a la pagina Oficial de Python y dirigirnos a las descargas https://www.python.org/downloads/
+### 2. La Pagina de Python te muestra claramente 2 Botones grandes amarillos los cuales puedes descargar dependiendo de la version que descargues
+### 3. En la Pestaña de descargar buscar el archivo Python-2.7.13.msi en mi caso es ese porque yo descargue esa versión
 ### 4. Abrir el Ejecutador con extencion "msi" 
 ### 5. Se abrira una ventana en donde tendras que dar siguiente para que comience la instalación.
 ![](https://tutorial.djangogirls.org/es/python_installation/images/add_python_to_windows_path.png)
-### 6. Es muy importante recordar la direccion de donde ira ubicado Pyton.
-### 7. Por ultimo dar clic en Finalizar y ya estará instalado Pyton. 
+### 6. Es muy importante recordar la direccion de donde ira ubicado Python.
+### 7. Por ultimo dar clic en Finalizar y ya estará instalado Python. 
 
-# **_`Instalación de Pyton en Linux`_**
+# **_`Instalación de Python en Linux`_**
 ***
 ![](http://pad2.whstatic.com/images/thumb/6/66/Install-Python-Step-19.jpg/900px-Install-Python-Step-19.jpg)
-### 1. Primereramente hay que revisar que version de Pyton esta intalada en tu ordenador, porque toda version de Linux viene instalada con Pyton.
+### 1. Primereramente hay que revisar que version de Python esta intalada en tu ordenador, porque toda version de Linux viene instalada con Python.
 ### 2. Instala la nueva versión en Ubuntu. Abre la terminal de Linux y escribe “sudoapt-get install Python”
 ### 3. instala la nueva versión en Red-hat y Fedora. Abre la terminal y escribe “sudo yum install Python”
 ![](http://pad3.whstatic.com/images/thumb/4/43/Install-Python-Step-21.jpg/900px-Install-Python-Step-21.jpg)
