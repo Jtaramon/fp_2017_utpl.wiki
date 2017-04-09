@@ -25,9 +25,10 @@
 ### 5. Buscar la Carpeta BIN ahi se encontrara el Ejecutable de Java
 ![](http://pad2.whstatic.com/images/thumb/4/4e/Install-Java-on-Linux-Step-6.jpg/900px-Install-Java-on-Linux-Step-6.jpg)
 
-# **_`Instalación de Pyton en Windows.`_** 
+# **_`Instalación de Python en Windows.`_** 
 
 ***
+![](http://1.bp.blogspot.com/-LXxmSUJ7-0Y/UHH3rYIAT_I/AAAAAAAAAgg/vkWAPacYALY/s1600/python-logo.png)
 ### 1. Primeramente seria el entrar a la pagina Oficial de Pyton y dirigirnos a las descargas https://www.python.org/downloads/
 ### 2. La Pagina de Pyton te muestra claramente 2 Botones grandes amarillos los cuales puedes descargar dependiendo de la version que descargues
 ### 3. En la Pestaña de descargar buscar el archivo Pyton-2.7.13.msi en mi caso es ese porque yo descargue esa versión
