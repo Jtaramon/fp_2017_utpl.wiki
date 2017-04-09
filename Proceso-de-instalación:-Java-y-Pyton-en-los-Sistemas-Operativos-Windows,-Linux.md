@@ -47,3 +47,8 @@
 ### 4. Instala la nueva versión en Arch Linux. Ingresa como usuario root. Escribe “pacman – S python”.
 ### 5. Descarga el entorno de desarrollo IDLE. Si deseas utilizar el entorno de desarrollo, lo puedes conseguir mediante el uso de tu gestor de software de distribución. Busca “Python IDLE" para encontrar e instalar el paquete.
 ![](http://pad3.whstatic.com/images/thumb/5/57/Install-Python-Step-23.jpg/900px-Install-Python-Step-23.jpg)
+
+## `Bibliografia`
+## https://tutorial.djangogirls.org/es/python_installation/
+## https://www.python.org/downloads/
+## http://es.wikihow.com/instalar-Java-en-Linux
