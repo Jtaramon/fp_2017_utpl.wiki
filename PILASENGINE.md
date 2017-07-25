@@ -21,5 +21,8 @@
 ### 2. El Desarrollo del Juego nos enseño mucho de Python, y de lo que se trataba PilasEngine
 
 ## ANEXOS
+## MENU PRINCIPAL
 ![](https://github.com/Jtaramon/fp_2017_utpl/blob/master/Captura.PNG)
+## ESCENA DEL JUEGO
+![](https://github.com/Jtaramon/fp_2017_utpl/blob/master/Captura1.PNG)
 
